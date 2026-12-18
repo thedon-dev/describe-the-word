@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Word Steal</title>
+    <meta
+      name="claude:search"
+      content="A pass-the-phone party word game for 2 to 6 teams. The describer spins for a word and has a set time (60 seconds by default) to get their teammate to guess it; if they miss, the next team gets a shorter steal (30 seconds by default) the point. First team to the chosen score (10 by default) wins. Bold game-show colours with a big countdown, buzzer and score bar, similar to Taboo or Password."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="top">
+        <div class="scores" id="scores"></div>
+        <div class="to" id="toWin">First<br />to 10</div>
+        <button class="icon" id="menuBtn" aria-label="Menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+            <circle cx="5" cy="12" r="2.4" />
+            <circle cx="12" cy="12" r="2.4" />
+            <circle cx="19" cy="12" r="2.4" />
+          </svg>
+        </button>
+      </header>
+      <main id="stage"><h1>Word Steal</h1></main>
+      <footer id="acts"></footer>
+    </div>
+
+    <div class="sheet" id="sheet">
+      <div class="panel" role="dialog" aria-label="Game menu">
+        <h2>Menu</h2>
+        <div id="fixes"></div>
+        <button class="btn ghost" id="helpBtn">How it works</button>
+        <button class="btn ghost" id="soundBtn">Sound: on</button>
+        <button class="btn ghost" id="newBtn">New game</button>
+        <button class="btn" id="closeBtn">Back to the game</button>
+      </div>
+    </div>
+
+    <div class="sheet" id="info">
+      <div class="panel" role="dialog" aria-label="How it works">
+        <h2>How it works</h2>
+        <div id="infoBody"></div>
+        <button class="btn" id="infoClose">Got it</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
